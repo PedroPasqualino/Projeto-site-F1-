@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#0f0f0f"/>
+        <stop offset="100%" stop-color="#171717"/>
+      </linearGradient>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+        <feGaussianBlur stdDeviation="4" result="blur"/>
+        <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+    </defs>
+    <rect width="1200" height="800" fill="url(#bg)"/>
+    <rect x="50" y="50" width="1100" height="700" rx="34" fill="#111" stroke="#333" stroke-width="3"/>
+    <path d="M 374 387 L 356 459 L 392 531 L 369 612 L 426 648 L 515 680 L 619 680 L 583 637 L 582 582 L 649 552 L 553 625 L 521 676 L 635 662 L 645 680 L 594 666 L 653 571 L 597 485 L 690 563 L 374 387 " fill="none" stroke="#e10600" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+    <path d="M 374 387 L 356 459 L 392 531 L 369 612 L 426 648 L 515 680 L 619 680 L 583 637 L 582 582 L 649 552 L 553 625 L 521 676 L 635 662 L 645 680 L 594 666 L 653 571 L 597 485 L 690 563 L 374 387 " fill="none" stroke="#ffffff" stroke-opacity="0.95" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="600" y="110" text-anchor="middle" font-family="Bebas Neue, Arial, sans-serif" font-size="82" fill="#fff" letter-spacing="5">Mexico</text>
+    <text x="600" y="165" text-anchor="middle" font-family="Rajdhani, Arial, sans-serif" font-size="30" fill="#d5d5d5">Circuit Layout 2025</text>
+  </svg>

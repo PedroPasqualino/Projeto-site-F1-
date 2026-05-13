@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#151515"/>
+        <stop offset="100%" stop-color="#0a0a0a"/>
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="800" fill="url(#bg)"/>
+    <rect x="40" y="40" width="1120" height="720" rx="40" fill="#111" stroke="#333" stroke-width="3"/>
+    <circle cx="250" cy="400" r="145" fill="#0f0f0f" stroke="#e10600" stroke-width="16"/>
+    <text x="250" y="440" text-anchor="middle" font-family="Bebas Neue, Arial, sans-serif" font-size="180" fill="#fff" letter-spacing="5">SF</text>
+    <text x="460" y="360" font-family="Bebas Neue, Arial, sans-serif" font-size="140" fill="#fff" letter-spacing="4">Ferrari</text>
+    <rect x="460" y="405" width="560" height="14" rx="7" fill="#e10600"/>
+    <text x="460" y="500" font-family="Rajdhani, Arial, sans-serif" font-size="56" fill="#d7d7d7">Formula 1 Team 2025</text>
+  </svg>

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>F1 WORLD 2026 | Nova Era</title>
+  <meta name="description" content="Site completo de Formula 1 2026 com equipes, calendario oficial, loja, Brasil na F1 e recursos de acessibilidade.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <div id="screenReaderLive" class="sr-only" aria-live="polite"></div>
+  <div id="visualFeedback" class="visual-feedback" aria-live="polite"></div>
+
+  <div id="a11yOnboarding" class="a11y-onboarding" aria-hidden="true">
+    <div id="a11yOnboardingDialog" class="a11y-dialog" role="dialog" aria-modal="true" aria-labelledby="a11yTitle">
+      <h2 id="a11yTitle">Acessibilidade</h2>
+      <div id="a11yStep1">
+        <p>Voce e uma pessoa portadora de deficiencia?</p>
+        <div class="a11y-actions">
+          <button id="a11yYes" class="btn btn-primary" aria-label="Sim, quero recursos de acessibilidade">Sim</button>
+          <button id="a11yNo" class="btn btn-secondary" aria-label="Nao, seguir normalmente">Nao</button>
+        </div>
+      </div>
+      <div id="a11yStep2" hidden>
+        <p>Qual recurso de acessibilidade voce deseja ativar?</p>
+        <div class="a11y-actions">
+          <button id="a11yHearing" class="btn btn-primary" aria-label="Ativar modo para deficiencia auditiva">Auditiva</button>
+          <button id="a11yVisual" class="btn btn-primary" aria-label="Ativar modo para deficiencia visual">Visual</button>
+          <button id="a11yBack" class="btn btn-secondary" aria-label="Voltar para etapa anterior">Voltar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="splash" class="splash" aria-hidden="true">
+    <img id="splashLogo" class="splash-logo" src="assets/logos/f1-logo.png" alt="Logo oficial da Formula 1" loading="eager">
+    <div id="splashFallback" class="splash-fallback" hidden>F1 WORLD 2026</div>
+  </div>
+
+  <div id="app" class="app" aria-hidden="true">
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Voltar para o inicio" data-audio="Inicio do site F1 World 2026">
+        <img id="headerLogo" class="brand-logo" src="assets/logos/f1-logo.png" alt="Logo oficial da Formula 1">
+        <span class="brand-text">WORLD 2026</span>
+      </a>
+
+      <div class="header-actions">
+        <nav class="desktop-nav" aria-label="Menu principal">
+          <a href="#inicio">Inicio</a>
+          <a href="#equipes">Equipes</a>
+          <a href="#pistas">Pistas</a>
+          <a href="#loja">Loja</a>
+          <a href="#brasil">Brasil</a>
+          <a href="#contato">Contato</a>
+        </nav>
+
+        <button id="themeToggle" class="theme-toggle" aria-label="Alternar modo claro e escuro">
+          <span aria-hidden="true">&#127937;</span>
+        </button>
+
+        <button
+          id="menuToggle"
+          class="menu-toggle"
+          aria-label="Abrir menu mobile"
+          aria-controls="mobileDrawer"
+          aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <aside id="mobileDrawer" class="mobile-drawer" aria-label="Navegacao mobile">
+      <div class="drawer-head">
+        <strong>Menu</strong>
+        <button id="drawerClose" class="icon-btn" aria-label="Fechar menu mobile">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <a class="drawer-link" href="#inicio">Inicio</a>
+      <a class="drawer-link" href="#equipes">Equipes</a>
+      <a class="drawer-link" href="#pistas">Pistas</a>
+      <a class="drawer-link" href="#loja">Loja</a>
+      <a class="drawer-link" href="#brasil">Brasil</a>
+      <a class="drawer-link" href="#contato">Contato</a>
+    </aside>
+    <div id="drawerBackdrop" class="drawer-backdrop"></div>
+
+    <div class="track-marquee" aria-label="Pistas da temporada 2026">
+      <div id="marqueeLine" class="track-marquee-line"></div>
+    </div>
+
+    <main>
+      <section id="inicio" class="hero" data-audio="Nova era da Formula 1 2026. Mais velocidade, nova geracao de carros e temporada historica.">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+          <p class="hero-tag">FIA Formula One World Championship</p>
+          <h1>NOVA ERA DA FORMULA 1 - 2026</h1>
+          <p class="hero-subtitle">Mais velocidade, nova geracao de carros, novas pistas e uma temporada historica.</p>
+          <div class="hero-buttons">
+            <a href="#equipes" class="btn btn-primary" aria-label="Ir para a secao de equipes">Ver equipes</a>
+            <a href="#pistas" class="btn btn-secondary" aria-label="Ir para o calendario de pistas">Ver calendario</a>
+          </div>
+          <div class="hero-metrics">
+            <article><strong>22</strong><span>Etapas Oficiais</span></article>
+            <article><strong>11</strong><span>Equipes</span></article>
+            <article><strong>2026</strong><span>Novo Regulamento</span></article>
+          </div>
+          <div class="telemetry-strip" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="equipes" class="section" data-audio="Secao de equipes da Formula 1 2026.">
+        <h2 class="section-title">AS EQUIPES DA TEMPORADA 2026</h2>
+        <div class="section-line"></div>
+        <p class="section-subtitle">Nova era tecnica, novos projetos e pilotos acessiveis apenas pelo modal de cada equipe.</p>
+        <div id="teamsGrid" class="cards-grid teams-grid"></div>
+      </section>
+
+      <section id="pistas" class="section" data-audio="Secao de pistas com calendario oficial da temporada 2026.">
+        <h2 class="section-title">CALENDARIO OFICIAL 2026</h2>
+        <div class="section-line"></div>
+        <p class="section-subtitle">22 etapas oficiais com bloco de calendario visual e layout do circuito nos detalhes.</p>
+        <div id="tracksGrid" class="cards-grid tracks-grid"></div>
+      </section>
+
+      <section id="loja" class="section" data-audio="Loja oficial com produtos da temporada 2026.">
+        <div class="shop-title-row">
+          <h2 class="section-title">LOJA OFICIAL F1 2026</h2>
+          <span class="exclusive-badge">COLECAO EXCLUSIVA</span>
+        </div>
+        <div class="section-line"></div>
+        <p class="section-subtitle">Selecione tamanho, adicione ao carrinho e receba animacao de bandeira na tela.</p>
+        <div id="productsGrid" class="cards-grid products-grid"></div>
+      </section>
+
+      <section id="brasil" class="section" data-audio="Secao sobre o Brasil na Formula 1 com Interlagos, lendas e a nova geracao.">
+        <h2 class="section-title">O BRASIL NA FORMULA 1</h2>
+        <div class="section-line"></div>
+        <div class="brazil-grid">
+          <article class="panel">
+            <h3>Interlagos</h3>
+            <p><strong>Nome oficial:</strong> Autodromo Jose Carlos Pace.</p>
+            <p><strong>Localizacao:</strong> Sao Paulo, SP.</p>
+            <p><strong>Comprimento:</strong> 4,309 km | <strong>Voltas:</strong> 71 | <strong>Capacidade:</strong> ~60.000.</p>
+            <p>Interlagos segue como um dos palcos mais iconicos do esporte, com corridas decisivas e finais dramaticos.</p>
+          </article>
+
+          <article class="panel">
+            <h3>Pilotos Brasileiros Historicos</h3>
+            <div id="legendsGrid" class="legends-grid"></div>
+          </article>
+
+          <article class="panel">
+            <h3>Brasil Hoje na F1</h3>
+            <div class="bortoleto-box">
+              <img src="assets/drivers/gabriel-bortoleto.svg" alt="Gabriel Bortoleto" loading="lazy">
+              <div>
+                <p><strong>Gabriel Bortoleto</strong> representa o Brasil no grid 2026 pela Audi F1 Team.</p>
+                <p>Campeao da Formula 3 (2023) e Formula 2 (2024), simboliza a nova geracao brasileira.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel">
+            <h3>Curiosidades</h3>
+            <ul class="facts-list">
+              <li>Alain Prost lidera em vitorias no GP do Brasil/Sao Paulo: 6.</li>
+              <li>Recorde de volta em corrida em Interlagos: 1:10.540 (Valtteri Bottas, 2018).</li>
+              <li>Senna venceu em casa sob forte pressao e virou referencia de performance em condicoes extremas.</li>
+            </ul>
+            <blockquote class="senna-quote">"Nao existe meio termo no compromisso com a excelencia."</blockquote>
+          </article>
+        </div>
+      </section>
+
+      <section id="contato" class="section" data-audio="Secao de contato com telefone, email, formulario e codigo QR de WhatsApp.">
+        <h2 class="section-title">ENTRE EM CONTATO</h2>
+        <div class="section-line"></div>
+        <div class="contact-grid">
+          <article class="panel">
+            <ul class="contact-list">
+              <li><span aria-hidden="true">&#128222;</span> <strong>Telefone:</strong> +55 (19) 3333-2026</li>
+              <li><span aria-hidden="true">&#128231;</span> <strong>E-mail:</strong> contato@f1world2026.com.br</li>
+              <li><span aria-hidden="true">&#128205;</span> <strong>Localizacao:</strong> Campinas, SP - Brasil</li>
+            </ul>
+            <div class="qr-box">
+              <div id="qrcode" class="qrcode-area" aria-label="QR Code WhatsApp"></div>
+              <p>Fale conosco no WhatsApp</p>
+            </div>
+          </article>
+
+          <article class="panel">
+            <form id="contactForm" novalidate>
+              <div class="field">
+                <label for="nome">Nome</label>
+                <input id="nome" name="nome" type="text" required aria-label="Nome">
+              </div>
+              <div class="field">
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="email" required aria-label="E-mail">
+              </div>
+              <div class="field">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" required aria-label="Mensagem"></textarea>
+              </div>
+              <button id="submitBtn" class="btn btn-primary" type="submit" aria-label="Enviar formulario">Enviar</button>
+              <p id="formStatus" class="form-status" aria-live="polite"></p>
+            </form>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-race-animation">
+        <div class="race-grid"></div>
+        <div class="race-lights"><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="finish-line"></div>
+        <div class="finish-flag" aria-hidden="true"></div>
+        <div class="track-line"></div>
+        <div class="speed-particles"><span></span><span></span><span></span><span></span></div>
+        <div class="f1-car-advanced" aria-hidden="true">
+          <div class="car-rear-wing"></div>
+          <div class="car-body"></div>
+          <div class="car-front-wing"></div>
+          <div class="wheel wheel-back"></div>
+          <div class="wheel wheel-front"></div>
+          <div class="car-smoke"></div>
+          <div class="car-smoke smoke-2"></div>
+        </div>
+      </div>
+      <p>&copy; 2026 F1 World - Todos os direitos reservados.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </footer>
+  </div>
+
+  <div id="globalModal" class="modal-overlay" aria-hidden="true">
+    <div id="globalModalPanel" class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+      <div class="modal-head">
+        <h3 id="modalTitle"></h3>
+        <button id="modalClose" class="icon-btn" aria-label="Fechar modal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <button
+    id="cartFab"
+    class="cart-fab"
+    aria-label="Abrir carrinho"
+    aria-controls="cartDrawer"
+    aria-expanded="false">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span id="cartCount" class="cart-count">0</span>
+  </button>
+
+  <aside id="cartDrawer" class="cart-drawer" aria-label="Carrinho de compras">
+    <div class="cart-head">
+      <h3>Carrinho</h3>
+      <button id="cartClose" class="icon-btn" aria-label="Fechar carrinho">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-foot">
+      <p class="subtotal-line"><span>Subtotal</span><strong id="cartSubtotal">R$ 0,00</strong></p>
+      <button id="checkoutBtn" class="btn btn-primary" aria-label="Finalizar compra">Finalizar compra</button>
+    </div>
+  </aside>
+  <div id="cartBackdrop" class="cart-backdrop"></div>
+
+  <button
+    id="a11yFab"
+    class="a11y-fab"
+    aria-label="Configuracoes de acessibilidade"
+    aria-controls="a11yPanel"
+    aria-expanded="false">
+    <span aria-hidden="true">&#9855;</span>
+  </button>
+
+  <aside id="a11yPanel" class="a11y-panel" aria-hidden="true" aria-label="Painel de acessibilidade">
+    <div class="a11y-panel-head">
+      <strong>Acessibilidade</strong>
+      <button id="a11yPanelClose" class="icon-btn" aria-label="Fechar painel de acessibilidade">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="a11y-panel-body">
+      <button id="modeDefaultBtn" class="btn btn-secondary">Modo padrao</button>
+      <button id="modeHearingBtn" class="btn btn-secondary">Modo auditiva</button>
+      <button id="modeVisualBtn" class="btn btn-secondary">Modo visual</button>
+      <button id="toggleCaptionsBtn" class="btn btn-secondary">Alternar legendas visuais</button>
+      <button id="stopAudioBtn" class="btn btn-secondary">Parar audio</button>
+      <button id="repeatAudioBtn" class="btn btn-secondary">Repetir audio</button>
+      <button id="disableVisualBtn" class="btn btn-secondary">Desativar acessibilidade visual</button>
+      <button id="fontIncreaseBtn" class="btn btn-secondary">Aumentar fonte</button>
+      <button id="fontDecreaseBtn" class="btn btn-secondary">Diminuir fonte</button>
+      <button id="contrastToggleBtn" class="btn btn-secondary">Alto contraste</button>
+    </div>
+    <p id="a11yStatus" class="a11y-status" aria-live="polite"></p>
+  </aside>
+  <div id="a11yPanelBackdrop" class="a11y-panel-backdrop"></div>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+</body>
+</html>

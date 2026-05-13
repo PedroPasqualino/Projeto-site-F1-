@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#0f0f0f"/>
+        <stop offset="100%" stop-color="#171717"/>
+      </linearGradient>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+        <feGaussianBlur stdDeviation="4" result="blur"/>
+        <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+    </defs>
+    <rect width="1200" height="800" fill="url(#bg)"/>
+    <rect x="50" y="50" width="1100" height="700" rx="34" fill="#111" stroke="#333" stroke-width="3"/>
+    <path d="M 291 344 L 205 328 L 150 373 L 120 333 L 157 405 L 120 381 L 120 360 L 120 314 L 120 341 L 120 454 L 120 339 L 120 331 L 120 336 L 228 292 L 212 349 L 209 451 L 164 452 L 227 350 L 291 344 " fill="none" stroke="#e10600" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+    <path d="M 291 344 L 205 328 L 150 373 L 120 333 L 157 405 L 120 381 L 120 360 L 120 314 L 120 341 L 120 454 L 120 339 L 120 331 L 120 336 L 228 292 L 212 349 L 209 451 L 164 452 L 227 350 L 291 344 " fill="none" stroke="#ffffff" stroke-opacity="0.95" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="600" y="110" text-anchor="middle" font-family="Bebas Neue, Arial, sans-serif" font-size="82" fill="#fff" letter-spacing="5">Baku</text>
+    <text x="600" y="165" text-anchor="middle" font-family="Rajdhani, Arial, sans-serif" font-size="30" fill="#d5d5d5">Circuit Layout 2025</text>
+  </svg>
